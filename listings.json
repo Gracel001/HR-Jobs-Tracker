@@ -1,5 +1,29 @@
 [
   {
+    "title": "Recruiting Scheduler",
+    "url": "https://stripe.com/jobs/search?gh_jid=8301264",
+    "location": "Singapore",
+    "date": "2026-11-30",
+    "company": "Stripe",
+    "category": "Recruiting & Talent Acquisition"
+  },
+  {
+    "title": "People Partner",
+    "url": "https://boards.greenhouse.io/figma/jobs/6239153004?gh_jid=6239153004",
+    "location": "San Francisco, CA • United States",
+    "date": "2026-11-30",
+    "company": "Figma",
+    "category": "HR Business Partner & People Partner"
+  },
+  {
+    "title": "GTM Recruiter (Contract)",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937106002",
+    "location": "Tokyo, Japan",
+    "date": "2026-11-29",
+    "company": "Databricks",
+    "category": "Recruiting & Talent Acquisition"
+  },
+  {
     "title": "SDC Recruiter",
     "url": "https://stripe.com/jobs/search?gh_jid=8288879",
     "location": "Bangalore",
@@ -104,9 +128,9 @@
     "category": "HR Business Partner & People Partner"
   },
   {
-    "title": "Recruiting Coordinator",
-    "url": "https://stripe.com/jobs/search?gh_jid=8301264",
-    "location": "Singapore",
+    "title": "Recruiting Scheduler",
+    "url": "https://stripe.com/jobs/search?gh_jid=8337362",
+    "location": "New York",
     "date": "2026-11-19",
     "company": "Stripe",
     "category": "Recruiting & Talent Acquisition"
@@ -115,14 +139,6 @@
     "title": "Recruiting Scheduler",
     "url": "https://stripe.com/jobs/search?gh_jid=8351504",
     "location": "Chicago",
-    "date": "2026-11-19",
-    "company": "Stripe",
-    "category": "Recruiting & Talent Acquisition"
-  },
-  {
-    "title": "Recruiting Scheduler",
-    "url": "https://stripe.com/jobs/search?gh_jid=8337362",
-    "location": "New York",
     "date": "2026-11-19",
     "company": "Stripe",
     "category": "Recruiting & Talent Acquisition"
@@ -152,14 +168,6 @@
     "category": "Recruiting & Talent Acquisition"
   },
   {
-    "title": "Technical Recruiter (Fixed Term Contract)",
-    "url": "https://stripe.com/jobs/search?gh_jid=8142856",
-    "location": "Singapore",
-    "date": "2026-11-19",
-    "company": "Stripe",
-    "category": "Recruiting & Talent Acquisition"
-  },
-  {
     "title": "University Recruiter",
     "url": "https://stripe.com/jobs/search?gh_jid=8159355",
     "location": "N/A",
@@ -176,14 +184,6 @@
     "category": "People Operations & HR Generalist"
   },
   {
-    "title": "GTM Recruiter",
-    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937106002",
-    "location": "Tokyo, Japan",
-    "date": "2026-11-19",
-    "company": "Databricks",
-    "category": "Recruiting & Talent Acquisition"
-  },
-  {
     "title": "GTM Talent Sourcer (Contract)",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8546786002",
     "location": "Singapore",
@@ -193,16 +193,16 @@
   },
   {
     "title": "GTM Talent Sourcer (Contract)",
-    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8200547002",
-    "location": "Sydney, Australia",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937105002",
+    "location": "Tokyo, Japan",
     "date": "2026-11-19",
     "company": "Databricks",
     "category": "Recruiting & Talent Acquisition"
   },
   {
     "title": "GTM Talent Sourcer (Contract)",
-    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937105002",
-    "location": "Tokyo, Japan",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8200547002",
+    "location": "Sydney, Australia",
     "date": "2026-11-19",
     "company": "Databricks",
     "category": "Recruiting & Talent Acquisition"
@@ -222,14 +222,6 @@
     "date": "2026-11-11",
     "company": "Notion",
     "category": "Recruiting & Talent Acquisition"
-  },
-  {
-    "title": "People Partner",
-    "url": "https://boards.greenhouse.io/figma/jobs/6239153004?gh_jid=6239153004",
-    "location": "San Francisco, CA • New York, NY • United States",
-    "date": "2026-11-09",
-    "company": "Figma",
-    "category": "HR Business Partner & People Partner"
   },
   {
     "title": "Technical Recruiter (London, United Kingdom)",
