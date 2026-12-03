@@ -2,12 +2,12 @@
 
 Entry-level and new grad roles across HR: recruiting, HRBP / people partner, HR analytics, L&D, compensation & benefits, employee relations, people operations, and more. Updated daily by GitHub Actions.
 
-_Last updated: 2026-12-02 11:27 UTC_
+_Last updated: 2026-12-03 15:24 UTC_
 
-## Browse 46 Roles by Category
+## Browse 45 Roles by Category
 
 - [Recruiting & Talent Acquisition](#recruiting--talent-acquisition) (33)
-- [HR Business Partner & People Partner](#hr-business-partner--people-partner) (5)
+- [HR Business Partner & People Partner](#hr-business-partner--people-partner) (4)
 - [HR Analytics, HRIS & Systems](#hr-analytics-hris--systems) (1)
 - [Compensation, Benefits & Payroll](#compensation-benefits--payroll) (1)
 - [Learning, Development & Talent Management](#learning-development--talent-management) (3)
@@ -19,20 +19,20 @@ _Last updated: 2026-12-02 11:27 UTC_
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
-| Stripe | Technical Recruiter (Fixed Term Contract) | SF, SEA, NYC, CHI, ATL | [Apply](https://stripe.com/jobs/search?gh_jid=8154525) | 2026-12-01 |
-| Airbnb | Recruiter, Commercial (12-Month Contract) | Tokyo, Japan | [Apply](https://careers.airbnb.com/positions/8377745?gh_jid=8377745) | 2026-12-01 |
-| Airbnb | Recruiter, Commercial (12-Month Contract) | Sydney, Australia | [Apply](https://careers.airbnb.com/positions/8377478?gh_jid=8377478) | 2026-12-01 |
+| Airbnb | Recruiter, Commercial (12-Month Contract) | Tokyo, Japan | [Apply](https://careers.airbnb.com/positions/8377745?gh_jid=8377745) | 2026-12-03 |
+| Airbnb | Recruiter, Commercial (12-Month Contract) | Sydney, Australia | [Apply](https://careers.airbnb.com/positions/8377478?gh_jid=8377478) | 2026-12-03 |
+| Stripe | GTM Recruiter (Fixed Term) | Chicago, Atlanta, US-Remote, Toro | [Apply](https://stripe.com/jobs/search?gh_jid=8016504) | 2026-12-02 |
+| Stripe | Product/Design Recruiter | Chicago, Atlanta, US-Remote, Toro | [Apply](https://stripe.com/jobs/search?gh_jid=8303870) | 2026-12-02 |
+| Stripe | Technical Recruiter (Fixed Term Contract) | SF, SEA, NYC, CHI, ATL | [Apply](https://stripe.com/jobs/search?gh_jid=8154525) | 2026-12-02 |
 | Stripe | Recruiting Scheduler | Singapore | [Apply](https://stripe.com/jobs/search?gh_jid=8301264) | 2026-11-30 |
 | Databricks | GTM Recruiter (Contract) | Tokyo, Japan | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8937106002) | 2026-11-29 |
 | Stripe | SDC Recruiter | Bangalore | [Apply](https://stripe.com/jobs/search?gh_jid=8288879) | 2026-11-25 |
-| Stripe | GTM Recruiter (Fixed Term) | Chicago, Atlanta, US-Remote, Toro | [Apply](https://stripe.com/jobs/search?gh_jid=8016504) | 2026-11-23 |
-| Stripe | Product/Design Recruiter | Chicago, Atlanta, US-Remote, Toro | [Apply](https://stripe.com/jobs/search?gh_jid=8303870) | 2026-11-23 |
 | Stripe | GTM Recruiter, OpenRouter (Fixed Term) | SF, NYC, CHI, US-Remote | [Apply](https://stripe.com/jobs/search?gh_jid=8404131) | 2026-11-20 |
 | Stripe | Technical Recruiter, OpenRouter (Fixed Term) | SF, NYC, CHI, US-Remote | [Apply](https://stripe.com/jobs/search?gh_jid=8404144) | 2026-11-20 |
 | Stripe | Core Recruiter (Fixed Term) | Chicago, Remote | [Apply](https://stripe.com/jobs/search?gh_jid=8301957) | 2026-11-19 |
 | Stripe | Design Recruiter | Chicago, Atlanta, US-Remote, Toro | [Apply](https://stripe.com/jobs/search?gh_jid=8163193) | 2026-11-19 |
-| Stripe | Recruiting Scheduler | Chicago | [Apply](https://stripe.com/jobs/search?gh_jid=8351504) | 2026-11-19 |
 | Stripe | Recruiting Scheduler | New York | [Apply](https://stripe.com/jobs/search?gh_jid=8337362) | 2026-11-19 |
+| Stripe | Recruiting Scheduler | Chicago | [Apply](https://stripe.com/jobs/search?gh_jid=8351504) | 2026-11-19 |
 | Stripe | Recruiting Scheduler (SF) | SF | [Apply](https://stripe.com/jobs/search?gh_jid=8231145) | 2026-11-19 |
 | Stripe | SDC Recruiter | Bengaluru | [Apply](https://stripe.com/jobs/search?gh_jid=8237526) | 2026-11-19 |
 | Databricks | GTM Talent Sourcer (Contract) | Sydney, Australia | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8200547002) | 2026-11-19 |
@@ -60,7 +60,6 @@ _Last updated: 2026-12-02 11:27 UTC_
 | Figma | People Partner | San Francisco, CA • United States | [Apply](https://boards.greenhouse.io/figma/jobs/6239153004?gh_jid=6239153004) | 2026-11-30 |
 | Stripe | People Partner, Technology | San Francisco, Chicago, New York City or Seattle | [Apply](https://stripe.com/jobs/search?gh_jid=7466921) | 2026-11-19 |
 | Ramp | People Business Partner, G&A | New York, NY (HQ) | [Apply](https://jobs.ashbyhq.com/ramp/a5c7c68a-33f9-4f78-929e-29b58f26d22a) | 2026-10-28 |
-| Notion | People Partner, EPD | San Francisco, California | [Apply](https://jobs.ashbyhq.com/notion/eed9cbca-72a2-49b3-b80f-0d6871de7492) | 2026-09-24 |
 | Palantir | People Partner | Washington, D.C. | [Apply](https://jobs.lever.co/palantir/99ab8dbd-fd69-4216-8c2a-09a202a1cb17) | 2020-08-04 |
 
 ## HR Analytics, HRIS & Systems
@@ -73,7 +72,7 @@ _Last updated: 2026-12-02 11:27 UTC_
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
-| Notion | Payroll Analyst, AMER  | San Francisco, California | [Apply](https://jobs.ashbyhq.com/notion/92de7ece-b7d9-4b2a-b9cb-b978cc690a46) | 2026-10-02 |
+| Notion | Payroll Analyst, Americas | San Francisco, California | [Apply](https://jobs.ashbyhq.com/notion/92de7ece-b7d9-4b2a-b9cb-b978cc690a46) | 2026-10-02 |
 
 ## Learning, Development & Talent Management
 
