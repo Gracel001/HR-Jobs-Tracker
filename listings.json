@@ -1,35 +1,43 @@
 [
   {
-    "title": "Recruiting Business Operations Analyst",
-    "url": "https://stripe.com/jobs/search?gh_jid=8404120",
-    "location": "US-Remote, Chicago, Atlanta",
-    "date": "2026-12-07",
+    "title": "Employee Relations Partner (Fixed Term Contract)",
+    "url": "https://stripe.com/jobs/search?gh_jid=8444693",
+    "location": "Bengaluru",
+    "date": "2026-12-09",
     "company": "Stripe",
-    "category": "Recruiting & Talent Acquisition"
+    "category": "Employee Relations, DEI & Culture"
   },
   {
-    "title": "Recruiter, Commercial (12-Month Contract)",
-    "url": "https://careers.airbnb.com/positions/8377478?gh_jid=8377478",
-    "location": "Sydney, Australia",
-    "date": "2026-12-07",
-    "company": "Airbnb",
+    "title": "Technical Recruiter (Fixed Term Contract)",
+    "url": "https://stripe.com/jobs/search?gh_jid=8163183",
+    "location": "TOR",
+    "date": "2026-12-09",
+    "company": "Stripe",
     "category": "Recruiting & Talent Acquisition"
   },
   {
     "title": "Recruiter, Commercial (12-Month Contract)",
     "url": "https://careers.airbnb.com/positions/8377745?gh_jid=8377745",
     "location": "Tokyo, Japan",
-    "date": "2026-12-07",
+    "date": "2026-12-09",
     "company": "Airbnb",
     "category": "Recruiting & Talent Acquisition"
   },
   {
-    "title": "Employee Relations Partner (Fixed Term Contract)",
-    "url": "https://stripe.com/jobs/search?gh_jid=8444693",
-    "location": "Bengaluru",
-    "date": "2026-12-06",
+    "title": "Recruiter, Commercial (12-Month Contract)",
+    "url": "https://careers.airbnb.com/positions/8377478?gh_jid=8377478",
+    "location": "Sydney, Australia",
+    "date": "2026-12-09",
+    "company": "Airbnb",
+    "category": "Recruiting & Talent Acquisition"
+  },
+  {
+    "title": "Recruiting Business Operations Analyst",
+    "url": "https://stripe.com/jobs/search?gh_jid=8404120",
+    "location": "US-Remote, Chicago, Atlanta",
+    "date": "2026-12-07",
     "company": "Stripe",
-    "category": "Employee Relations, DEI & Culture"
+    "category": "Recruiting & Talent Acquisition"
   },
   {
     "title": "GTM Recruiter (Contract)",
@@ -43,14 +51,6 @@
     "title": "GTM Talent Sourcer (Contract)",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937105002",
     "location": "Tokyo, Japan",
-    "date": "2026-12-04",
-    "company": "Databricks",
-    "category": "Recruiting & Talent Acquisition"
-  },
-  {
-    "title": "Recruiter (Contract)",
-    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8771702002",
-    "location": "Singapore",
     "date": "2026-12-04",
     "company": "Databricks",
     "category": "Recruiting & Talent Acquisition"
@@ -168,14 +168,6 @@
     "category": "Recruiting & Talent Acquisition"
   },
   {
-    "title": "Recruiting Scheduler",
-    "url": "https://stripe.com/jobs/search?gh_jid=8351504",
-    "location": "Chicago",
-    "date": "2026-11-19",
-    "company": "Stripe",
-    "category": "Recruiting & Talent Acquisition"
-  },
-  {
     "title": "SDC Recruiter",
     "url": "https://stripe.com/jobs/search?gh_jid=8237526",
     "location": "Bengaluru",
@@ -206,14 +198,6 @@
     "date": "2026-11-04",
     "company": "Ramp",
     "category": "Recruiting & Talent Acquisition"
-  },
-  {
-    "title": "Talent Program and Events Strategist",
-    "url": "https://jobs.lever.co/palantir/133e2f49-685b-4234-b118-8d8e6851fb2e",
-    "location": "New York, NY",
-    "date": "2026-11-03",
-    "company": "Palantir",
-    "category": "Other HR Programs & Roles"
   },
   {
     "title": "Sales Recruiter (London, United Kingdom)",
@@ -261,14 +245,6 @@
     "location": "Tokyo, Japan ",
     "date": "2026-10-08",
     "company": "Notion",
-    "category": "Recruiting & Talent Acquisition"
-  },
-  {
-    "title": "Data Engineer - Talent Acquisition Operations",
-    "url": "https://jobs.lever.co/palantir/1b690123-1766-4e75-a0ef-0f58afa864b4",
-    "location": "New York, NY",
-    "date": "2026-10-07",
-    "company": "Palantir",
     "category": "Recruiting & Talent Acquisition"
   },
   {
@@ -334,21 +310,5 @@
     "date": "2026-05-07",
     "company": "Ramp",
     "category": "Recruiting & Talent Acquisition"
-  },
-  {
-    "title": "People Partner",
-    "url": "https://jobs.lever.co/palantir/99ab8dbd-fd69-4216-8c2a-09a202a1cb17",
-    "location": "Washington, D.C.",
-    "date": "2020-08-04",
-    "company": "Palantir",
-    "category": "HR Business Partner & People Partner"
-  },
-  {
-    "title": "People Operations Specialist",
-    "url": "https://jobs.lever.co/palantir/d73f352a-1449-4e33-9017-d76deb3a2c0b",
-    "location": "London, United Kingdom",
-    "date": "2019-08-21",
-    "company": "Palantir",
-    "category": "People Operations & HR Generalist"
   }
 ]
