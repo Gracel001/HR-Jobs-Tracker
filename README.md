@@ -2,29 +2,31 @@
 
 Entry-level and new grad roles across HR: recruiting, HRBP / people partner, HR analytics, L&D, compensation & benefits, employee relations, people operations, and more. Updated daily by GitHub Actions.
 
-_Last updated: 2026-12-14 04:02 UTC_
+_Last updated: 2026-12-15 10:25 UTC_
 
-## Browse 46 Roles by Category
+## Browse 49 Roles by Category
 
-- [Recruiting & Talent Acquisition](#recruiting--talent-acquisition) (29)
+- [Recruiting & Talent Acquisition](#recruiting--talent-acquisition) (31)
 - [HR Business Partner & People Partner](#hr-business-partner--people-partner) (5)
 - [HR Analytics, HRIS & Systems](#hr-analytics-hris--systems) (1)
 - [Compensation, Benefits & Payroll](#compensation-benefits--payroll) (1)
 - [Learning, Development & Talent Management](#learning-development--talent-management) (4)
 - [Employee Relations, DEI & Culture](#employee-relations-dei--culture) (1)
-- [People Operations & HR Generalist](#people-operations--hr-generalist) (2)
+- [People Operations & HR Generalist](#people-operations--hr-generalist) (3)
 - [Other HR Programs & Roles](#other-hr-programs--roles) (3)
 
 ## Recruiting & Talent Acquisition
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| Databricks | GTM Recruiter (Contract) | Singapore | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8729618002) | 2026-12-14 |
+| Databricks | GTM Recruiter (Contract) | Tokyo, Japan | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8937106002) | 2026-12-14 |
+| Databricks | GTM Talent Sourcer (Contract) | Tokyo, Japan | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8937105002) | 2026-12-14 |
 | Stripe | People Systems Recruiting Administrator | US - Remote | [Apply](https://stripe.com/jobs/search?gh_jid=8469541) | 2026-12-11 |
 | Stripe | Technical Recruiter (Fixed Term Contract) | TOR | [Apply](https://stripe.com/jobs/search?gh_jid=8163183) | 2026-12-11 |
 | Stripe | People Support Associate (Recruitment Coordination) | Bengaluru | [Apply](https://stripe.com/jobs/search?gh_jid=8447243) | 2026-12-10 |
 | Stripe | Recruiting Biz Ops - Business Analyst | US-Remote, Chicago, Atlanta | [Apply](https://stripe.com/jobs/search?gh_jid=8404120) | 2026-12-10 |
 | Airbnb | Recruiter, Commercial (12-Month Contract) | Sydney, Australia | [Apply](https://careers.airbnb.com/positions/8377478?gh_jid=8377478) | 2026-12-09 |
-| Airbnb | Recruiter, Commercial (12-Month Contract) | Tokyo, Japan | [Apply](https://careers.airbnb.com/positions/8377745?gh_jid=8377745) | 2026-12-09 |
 | Stripe | GTM Recruiter (Fixed Term) | Chicago, Atlanta, US-Remote, Toro | [Apply](https://stripe.com/jobs/search?gh_jid=8016504) | 2026-12-02 |
 | Stripe | Product/Design Recruiter | Chicago, Atlanta, US-Remote, Toro | [Apply](https://stripe.com/jobs/search?gh_jid=8303870) | 2026-12-02 |
 | Stripe | Technical Recruiter (Fixed Term Contract) | SF, SEA, NYC, CHI, ATL | [Apply](https://stripe.com/jobs/search?gh_jid=8154525) | 2026-12-02 |
@@ -75,8 +77,8 @@ _Last updated: 2026-12-14 04:02 UTC_
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| Stripe | Sales Development & Vendor Enablement Training Specialist | Malaysia | [Apply](https://stripe.com/jobs/search?gh_jid=8393428) | 2026-12-14 |
 | Figma | L&D & Onboarding Partner | San Francisco, CA | [Apply](https://boards.greenhouse.io/figma/jobs/6281313004?gh_jid=6281313004) | 2026-12-10 |
-| Stripe | Sales Development & Vendor Enablement Training Specialist | Malaysia | [Apply](https://stripe.com/jobs/search?gh_jid=8393428) | 2026-11-24 |
 | Notion | Talent Management | San Francisco, California | [Apply](https://jobs.ashbyhq.com/notion/9a4b059a-f42b-438e-8098-9acda96825bf) | 2026-09-24 |
 | Notion | [Contract] Language Training Specialist - Japanese  | Tokyo, Japan  | [Apply](https://jobs.ashbyhq.com/notion/f1f9e19d-cbf3-49eb-9824-d04adf2e3d75) | 2026-08-14 |
 
@@ -90,6 +92,7 @@ _Last updated: 2026-12-14 04:02 UTC_
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| Stripe | People Operations Systems Administrator | Mexico City | [Apply](https://stripe.com/jobs/search?gh_jid=8227572) | 2026-12-14 |
 | Stripe | Global People Operations - Systems Administrator | Bengaluru | [Apply](https://stripe.com/jobs/search?gh_jid=8227570) | 2026-11-19 |
 | Palantir | People Operations Specialist | London, United Kingdom | [Apply](https://jobs.lever.co/palantir/d73f352a-1449-4e33-9017-d76deb3a2c0b) | 2019-08-21 |
 
