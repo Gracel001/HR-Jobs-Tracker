@@ -2,14 +2,14 @@
 
 Entry-level and new grad roles across HR: recruiting, HRBP / people partner, HR analytics, L&D, compensation & benefits, employee relations, people operations, and more. Updated daily by GitHub Actions.
 
-_Last updated: 2026-12-17 18:08 UTC_
+_Last updated: 2026-12-18 17:56 UTC_
 
 ## Browse 48 Roles by Category
 
-- [Recruiting & Talent Acquisition](#recruiting--talent-acquisition) (29)
+- [Recruiting & Talent Acquisition](#recruiting--talent-acquisition) (28)
 - [HR Business Partner & People Partner](#hr-business-partner--people-partner) (5)
 - [HR Analytics, HRIS & Systems](#hr-analytics-hris--systems) (1)
-- [Compensation, Benefits & Payroll](#compensation-benefits--payroll) (1)
+- [Compensation, Benefits & Payroll](#compensation-benefits--payroll) (2)
 - [Learning, Development & Talent Management](#learning-development--talent-management) (4)
 - [Employee Relations, DEI & Culture](#employee-relations-dei--culture) (2)
 - [People Operations & HR Generalist](#people-operations--hr-generalist) (3)
@@ -27,7 +27,6 @@ _Last updated: 2026-12-17 18:08 UTC_
 | Stripe | Product/Design Recruiter | Chicago, Atlanta, US-Remote, Toro | [Apply](https://stripe.com/jobs/search?gh_jid=8303870) | 2026-12-15 |
 | Stripe | Recruiting Biz Ops - Business Analyst | US-Remote, Chicago, Atlanta | [Apply](https://stripe.com/jobs/search?gh_jid=8404120) | 2026-12-15 |
 | Stripe | Recruiting Scheduler | Singapore | [Apply](https://stripe.com/jobs/search?gh_jid=8301264) | 2026-12-15 |
-| Stripe | Recruiting Scheduler | New York | [Apply](https://stripe.com/jobs/search?gh_jid=8337362) | 2026-12-15 |
 | Stripe | SDC Recruiter | Bengaluru | [Apply](https://stripe.com/jobs/search?gh_jid=8237526) | 2026-12-15 |
 | Stripe | SDC Recruiter | Bangalore | [Apply](https://stripe.com/jobs/search?gh_jid=8288879) | 2026-12-15 |
 | Stripe | Technical Recruiter (Fixed Term Contract) | TOR | [Apply](https://stripe.com/jobs/search?gh_jid=8163183) | 2026-12-15 |
@@ -69,6 +68,7 @@ _Last updated: 2026-12-17 18:08 UTC_
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| Pinterest | Payroll Analyst, EMEA & APAC | Dublin, IE | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8430190) | 2026-12-18 |
 | Notion | Payroll Analyst, Americas | San Francisco, California | [Apply](https://jobs.ashbyhq.com/notion/92de7ece-b7d9-4b2a-b9cb-b978cc690a46) | 2026-10-02 |
 
 ## Learning, Development & Talent Management
