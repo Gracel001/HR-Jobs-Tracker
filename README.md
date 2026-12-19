@@ -2,7 +2,7 @@
 
 Entry-level and new grad roles across HR: recruiting, HRBP / people partner, HR analytics, L&D, compensation & benefits, employee relations, people operations, and more. Updated daily by GitHub Actions.
 
-_Last updated: 2026-12-18 17:56 UTC_
+_Last updated: 2026-12-19 17:24 UTC_
 
 ## Browse 48 Roles by Category
 
