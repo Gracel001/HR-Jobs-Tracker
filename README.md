@@ -2,11 +2,11 @@
 
 Entry-level and new grad roles across HR: recruiting, HRBP / people partner, HR analytics, L&D, compensation & benefits, employee relations, people operations, and more. Updated daily by GitHub Actions.
 
-_Last updated: 2026-12-19 17:24 UTC_
+_Last updated: 2026-12-20 17:33 UTC_
 
-## Browse 48 Roles by Category
+## Browse 47 Roles by Category
 
-- [Recruiting & Talent Acquisition](#recruiting--talent-acquisition) (28)
+- [Recruiting & Talent Acquisition](#recruiting--talent-acquisition) (27)
 - [HR Business Partner & People Partner](#hr-business-partner--people-partner) (5)
 - [HR Analytics, HRIS & Systems](#hr-analytics-hris--systems) (1)
 - [Compensation, Benefits & Payroll](#compensation-benefits--payroll) (2)
@@ -24,13 +24,12 @@ _Last updated: 2026-12-19 17:24 UTC_
 | Stripe | GTM Recruiter, OpenRouter (Fixed Term) | SF, NYC, CHI, US-Remote | [Apply](https://stripe.com/jobs/search?gh_jid=8404131) | 2026-12-15 |
 | Stripe | People Support Associate (Recruitment Coordination) | Bengaluru | [Apply](https://stripe.com/jobs/search?gh_jid=8447243) | 2026-12-15 |
 | Stripe | People Systems Recruiting Administrator | US - Remote | [Apply](https://stripe.com/jobs/search?gh_jid=8469541) | 2026-12-15 |
-| Stripe | Product/Design Recruiter | Chicago, Atlanta, US-Remote, Toro | [Apply](https://stripe.com/jobs/search?gh_jid=8303870) | 2026-12-15 |
 | Stripe | Recruiting Biz Ops - Business Analyst | US-Remote, Chicago, Atlanta | [Apply](https://stripe.com/jobs/search?gh_jid=8404120) | 2026-12-15 |
 | Stripe | Recruiting Scheduler | Singapore | [Apply](https://stripe.com/jobs/search?gh_jid=8301264) | 2026-12-15 |
-| Stripe | SDC Recruiter | Bengaluru | [Apply](https://stripe.com/jobs/search?gh_jid=8237526) | 2026-12-15 |
 | Stripe | SDC Recruiter | Bangalore | [Apply](https://stripe.com/jobs/search?gh_jid=8288879) | 2026-12-15 |
-| Stripe | Technical Recruiter (Fixed Term Contract) | TOR | [Apply](https://stripe.com/jobs/search?gh_jid=8163183) | 2026-12-15 |
+| Stripe | SDC Recruiter | Bengaluru | [Apply](https://stripe.com/jobs/search?gh_jid=8237526) | 2026-12-15 |
 | Stripe | Technical Recruiter (Fixed Term Contract) | SF, SEA, NYC, CHI, ATL | [Apply](https://stripe.com/jobs/search?gh_jid=8154525) | 2026-12-15 |
+| Stripe | Technical Recruiter (Fixed Term Contract) | TOR | [Apply](https://stripe.com/jobs/search?gh_jid=8163183) | 2026-12-15 |
 | Stripe | Technical Recruiter, OpenRouter (Fixed Term) | SF, NYC, CHI, US-Remote | [Apply](https://stripe.com/jobs/search?gh_jid=8404144) | 2026-12-15 |
 | Databricks | GTM Recruiter (Contract) | Singapore | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8729618002) | 2026-12-14 |
 | Databricks | GTM Recruiter (Contract) | Tokyo, Japan | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8937106002) | 2026-12-14 |
