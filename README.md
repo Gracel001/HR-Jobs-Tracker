@@ -2,17 +2,17 @@
 
 Entry-level and new grad roles across HR: recruiting, HRBP / people partner, HR analytics, L&D, compensation & benefits, employee relations, people operations, and more. Updated daily by GitHub Actions.
 
-_Last updated: 2026-12-20 17:33 UTC_
+_Last updated: 2026-12-21 21:22 UTC_
 
-## Browse 47 Roles by Category
+## Browse 49 Roles by Category
 
 - [Recruiting & Talent Acquisition](#recruiting--talent-acquisition) (27)
-- [HR Business Partner & People Partner](#hr-business-partner--people-partner) (5)
+- [HR Business Partner & People Partner](#hr-business-partner--people-partner) (6)
 - [HR Analytics, HRIS & Systems](#hr-analytics-hris--systems) (1)
 - [Compensation, Benefits & Payroll](#compensation-benefits--payroll) (2)
 - [Learning, Development & Talent Management](#learning-development--talent-management) (4)
 - [Employee Relations, DEI & Culture](#employee-relations-dei--culture) (2)
-- [People Operations & HR Generalist](#people-operations--hr-generalist) (3)
+- [People Operations & HR Generalist](#people-operations--hr-generalist) (4)
 - [Other HR Programs & Roles](#other-hr-programs--roles) (3)
 
 ## Recruiting & Talent Acquisition
@@ -51,6 +51,7 @@ _Last updated: 2026-12-20 17:33 UTC_
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| Notion | People Partner, Foundation | San Francisco, California | [Apply](https://jobs.ashbyhq.com/notion/52fd9d0c-053f-4944-9a0d-edb699c58555) | 2026-12-21 |
 | Stripe | People Partner, Go To Market | San Francisco, Seattle or NYC | [Apply](https://stripe.com/jobs/search?gh_jid=8248092) | 2026-12-15 |
 | Stripe | People Partner, Technology | San Francisco, Chicago, New York City or Seattle | [Apply](https://stripe.com/jobs/search?gh_jid=7466921) | 2026-12-15 |
 | Figma | People Partner | San Francisco, CA • United States | [Apply](https://boards.greenhouse.io/figma/jobs/6239153004?gh_jid=6239153004) | 2026-11-30 |
@@ -90,7 +91,8 @@ _Last updated: 2026-12-20 17:33 UTC_
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
-| Stripe | People Operations Specialist, Offboarding | Remote California, USA | [Apply](https://stripe.com/jobs/search?gh_jid=8438352) | 2026-12-16 |
+| Stripe | HR Operations Specialist (Centralized Operations) | Mexico City | [Apply](https://stripe.com/jobs/search?gh_jid=8474043) | 2026-12-21 |
+| Stripe | People Operations Specialist, Offboarding | Remote California, USA | [Apply](https://stripe.com/jobs/search?gh_jid=8438352) | 2026-12-21 |
 | Stripe | People Operations Systems Administrator | Mexico City | [Apply](https://stripe.com/jobs/search?gh_jid=8227572) | 2026-12-15 |
 | Palantir | People Operations Specialist | London, United Kingdom | [Apply](https://jobs.lever.co/palantir/d73f352a-1449-4e33-9017-d76deb3a2c0b) | 2019-08-21 |
 
