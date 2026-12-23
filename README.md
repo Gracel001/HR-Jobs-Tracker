@@ -2,7 +2,7 @@
 
 Entry-level and new grad roles across HR: recruiting, HRBP / people partner, HR analytics, L&D, compensation & benefits, employee relations, people operations, and more. Updated daily by GitHub Actions.
 
-_Last updated: 2026-12-22 19:45 UTC_
+_Last updated: 2026-12-23 19:24 UTC_
 
 ## Browse 48 Roles by Category
 
@@ -30,8 +30,8 @@ _Last updated: 2026-12-22 19:45 UTC_
 | Stripe | Technical Recruiter (Fixed Term Contract) | TOR | [Apply](https://stripe.com/jobs/search?gh_jid=8163183) | 2026-12-15 |
 | Stripe | Technical Recruiter (Fixed Term Contract) | SF, SEA, NYC, CHI, ATL | [Apply](https://stripe.com/jobs/search?gh_jid=8154525) | 2026-12-15 |
 | Stripe | Technical Recruiter, OpenRouter (Fixed Term) | SF, NYC, CHI, US-Remote | [Apply](https://stripe.com/jobs/search?gh_jid=8404144) | 2026-12-15 |
-| Databricks | GTM Recruiter (Contract) | Tokyo, Japan | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8937106002) | 2026-12-14 |
 | Databricks | GTM Recruiter (Contract) | Singapore | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8729618002) | 2026-12-14 |
+| Databricks | GTM Recruiter (Contract) | Tokyo, Japan | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8937106002) | 2026-12-14 |
 | Databricks | GTM Talent Sourcer (Contract) | Tokyo, Japan | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8937105002) | 2026-12-14 |
 | Notion | GTM Recruiter, Singapore | Singapore | [Apply](https://jobs.ashbyhq.com/notion/6bfca735-47e8-457a-9624-2081ee5f3baf) | 2026-11-11 |
 | Ramp | Recruiting Coordinator (Temporary Full Time) | New York, NY (HQ) | [Apply](https://jobs.ashbyhq.com/ramp/af262319-1c4f-4a36-93bd-ef260cb02aed) | 2026-11-04 |
@@ -90,8 +90,8 @@ _Last updated: 2026-12-22 19:45 UTC_
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| Stripe | People Operations Specialist, Offboarding | Remote - California, US | [Apply](https://stripe.com/jobs/search?gh_jid=8438352) | 2026-12-23 |
 | Stripe | HR Operations Specialist (Centralized Operations) | Mexico City | [Apply](https://stripe.com/jobs/search?gh_jid=8474043) | 2026-12-21 |
-| Stripe | People Operations Specialist, Offboarding | Remote California, USA | [Apply](https://stripe.com/jobs/search?gh_jid=8438352) | 2026-12-21 |
 | Stripe | People Operations Systems Administrator | Mexico City | [Apply](https://stripe.com/jobs/search?gh_jid=8227572) | 2026-12-15 |
 | Palantir | People Operations Specialist | London, United Kingdom | [Apply](https://jobs.lever.co/palantir/d73f352a-1449-4e33-9017-d76deb3a2c0b) | 2019-08-21 |
 
