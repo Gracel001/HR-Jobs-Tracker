@@ -2,11 +2,11 @@
 
 Entry-level and new grad roles across HR: recruiting, HRBP / people partner, HR analytics, L&D, compensation & benefits, employee relations, people operations, and more. Updated daily by GitHub Actions.
 
-_Last updated: 2026-12-23 19:24 UTC_
+_Last updated: 2026-12-24 19:19 UTC_
 
-## Browse 48 Roles by Category
+## Browse 49 Roles by Category
 
-- [Recruiting & Talent Acquisition](#recruiting--talent-acquisition) (26)
+- [Recruiting & Talent Acquisition](#recruiting--talent-acquisition) (27)
 - [HR Business Partner & People Partner](#hr-business-partner--people-partner) (6)
 - [HR Analytics, HRIS & Systems](#hr-analytics-hris--systems) (1)
 - [Compensation, Benefits & Payroll](#compensation-benefits--payroll) (2)
@@ -19,7 +19,8 @@ _Last updated: 2026-12-23 19:24 UTC_
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
-| Stripe | GTM Recruiter (Fixed Term) | Chicago, Atlanta, US-Remote, Toro | [Apply](https://stripe.com/jobs/search?gh_jid=8016504) | 2026-12-15 |
+| Stripe | GTM Recruiter (Fixed Term) | Chicago, Atlanta, US-Remote, Toro | [Apply](https://stripe.com/jobs/search?gh_jid=8016504) | 2026-12-24 |
+| Stripe | Recruiting Scheduler | Chicago | [Apply](https://stripe.com/jobs/search?gh_jid=8351504) | 2026-12-24 |
 | Stripe | GTM Recruiter, OpenRouter (Fixed Term) | SF, NYC, CHI, US-Remote | [Apply](https://stripe.com/jobs/search?gh_jid=8404131) | 2026-12-15 |
 | Stripe | People Support Associate (Recruitment Coordination) | Bengaluru | [Apply](https://stripe.com/jobs/search?gh_jid=8447243) | 2026-12-15 |
 | Stripe | People Systems Recruiting Administrator | US - Remote | [Apply](https://stripe.com/jobs/search?gh_jid=8469541) | 2026-12-15 |
