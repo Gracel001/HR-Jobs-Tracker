@@ -2,9 +2,9 @@
 
 Entry-level and new grad roles across HR: recruiting, HRBP / people partner, HR analytics, L&D, compensation & benefits, employee relations, people operations, and more. Updated daily by GitHub Actions.
 
-_Last updated: 2026-12-24 19:19 UTC_
+_Last updated: 2026-12-25 19:07 UTC_
 
-## Browse 49 Roles by Category
+## Browse 48 Roles by Category
 
 - [Recruiting & Talent Acquisition](#recruiting--talent-acquisition) (27)
 - [HR Business Partner & People Partner](#hr-business-partner--people-partner) (6)
@@ -12,7 +12,7 @@ _Last updated: 2026-12-24 19:19 UTC_
 - [Compensation, Benefits & Payroll](#compensation-benefits--payroll) (2)
 - [Learning, Development & Talent Management](#learning-development--talent-management) (4)
 - [Employee Relations, DEI & Culture](#employee-relations-dei--culture) (2)
-- [People Operations & HR Generalist](#people-operations--hr-generalist) (4)
+- [People Operations & HR Generalist](#people-operations--hr-generalist) (3)
 - [Other HR Programs & Roles](#other-hr-programs--roles) (3)
 
 ## Recruiting & Talent Acquisition
@@ -91,7 +91,6 @@ _Last updated: 2026-12-24 19:19 UTC_
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
-| Stripe | People Operations Specialist, Offboarding | Remote - California, US | [Apply](https://stripe.com/jobs/search?gh_jid=8438352) | 2026-12-23 |
 | Stripe | HR Operations Specialist (Centralized Operations) | Mexico City | [Apply](https://stripe.com/jobs/search?gh_jid=8474043) | 2026-12-21 |
 | Stripe | People Operations Systems Administrator | Mexico City | [Apply](https://stripe.com/jobs/search?gh_jid=8227572) | 2026-12-15 |
 | Palantir | People Operations Specialist | London, United Kingdom | [Apply](https://jobs.lever.co/palantir/d73f352a-1449-4e33-9017-d76deb3a2c0b) | 2019-08-21 |
